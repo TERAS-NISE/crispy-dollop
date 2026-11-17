@@ -21,6 +21,41 @@ def input_size():
 def main():
     print("Программа для работы с двумерными массивами")
 
+def manual_input(rows, cols):
+    matrix = []
+
+    for i in range(rows):
+        row = []
+
+        for j in range(cols):
+            while True:
+                try:
+                    value = int(input(
+                        f"Введите элемент [{i}][{j}]: "
+                    ))
+
+                    row.append(value)
+                    break
+
+                except ValueError:
+                    print("Введите целое число.")
+
+        matrix.append(row)
+
+    return matrix
+
+def random_input(rows, cols):
+    matrix = []
+
+    for i in range(rows):
+        row = []
+
+        for j in range(cols):
+            row.append(random.randint(0, 100))
+
+        matrix.append(row)
+
+    return matrix
 
 if __name__ == "__main__":
     main()
