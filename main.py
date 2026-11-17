@@ -78,5 +78,18 @@ def create_matrix_menu(rows, cols):
         else:
             print("Неверный пункт меню.")
 
+def show_matrix(matrix):
+    if matrix is None:
+        print("Массив еще не создан.")
+        return
+
+    print("\nДВУМЕРНЫЙ МАССИВ:")
+
+    for row in matrix:
+        for element in row:
+            print(f"{element:5}", end="")
+
+        print()
+
 if __name__ == "__main__":
     main()
