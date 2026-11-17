@@ -57,5 +57,26 @@ def random_input(rows, cols):
 
     return matrix
 
+def create_matrix_menu(rows, cols):
+    while True:
+        print("\n--- СОЗДАНИЕ МАССИВА ---")
+        print("1. Ручное заполнение")
+        print("2. Автоматическое заполнение")
+        print("0. Назад")
+
+        choice = input("Выберите способ: ")
+
+        if choice == "1":
+            return manual_input(rows, cols)
+
+        elif choice == "2":
+            return random_input(rows, cols)
+
+        elif choice == "0":
+            return None
+
+        else:
+            print("Неверный пункт меню.")
+
 if __name__ == "__main__":
     main()
