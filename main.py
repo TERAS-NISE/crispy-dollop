@@ -104,5 +104,13 @@ def max_sum_row(matrix):
 
     return index, sums[index]
 
+def diagonal_sum(matrix):
+    total = 0
+
+    for i in range(min(len(matrix), len(matrix[0]))):
+        total += matrix[i][i]
+
+    return total
+
 if __name__ == "__main__":
     main()
