@@ -97,5 +97,12 @@ def square_elements(matrix):
         for row in matrix
     ]
 
+def max_sum_row(matrix):
+    sums = [sum(row) for row in matrix]
+
+    index = sums.index(max(sums))
+
+    return index, sums[index]
+
 if __name__ == "__main__":
     main()
