@@ -91,5 +91,11 @@ def show_matrix(matrix):
 
         print()
 
+def square_elements(matrix):
+    return [
+        [element ** 2 for element in row]
+        for row in matrix
+    ]
+
 if __name__ == "__main__":
     main()
