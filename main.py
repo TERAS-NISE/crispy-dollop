@@ -137,6 +137,47 @@ def positive_sum_without_zero_rows(matrix):
 
     return total
 
+def functions_menu(matrix):
+    while True:
+        print("\n--- ВЫПОЛНЕНИЕ ФУНКЦИЙ ---")
+        print("а. Возведение элементов в квадрат")
+        print("б. Строка с наибольшей суммой")
+        print("в. Сумма главной диагонали")
+        print("г. Координаты максимального элемента")
+        print("д. Сумма положительных элементов строк без нулей")
+        print("0. Назад")
+
+        choice = input("Выберите функцию: ").lower()
+
+        if choice == "а":
+            matrix = square_elements(matrix)
+            print("Элементы возведены в квадрат.")
+            show_matrix(matrix)
+
+        elif choice == "б":
+            index, result = max_sum_row(matrix)
+            print(f"Строка: {index + 1}")
+            print(f"Сумма: {result}")
+
+        elif choice == "в":
+            print("Сумма главной диагонали:",
+                  main_diagonal_sum(matrix))
+
+        elif choice == "г":
+            value, row, col = max_element_position(matrix)
+            print("Максимальный элемент:", value)
+            print("Строка:", row + 1)
+            print("Столбец:", col + 1)
+
+        elif choice == "д":
+            print("Искомая сумма:",
+                  positive_sum_without_zero_rows(matrix))
+
+        elif choice == "0":
+            return matrix
+
+        else:
+            print("Неверный пункт меню.")
 
 if __name__ == "__main__":
     main()
