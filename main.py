@@ -126,5 +126,17 @@ def max_element_position(matrix):
 
     return max_value, max_row, max_col
 
+def positive_sum_without_zero_rows(matrix):
+    total = 0
+
+    for row in matrix:
+        if 0 not in row:
+            for element in row:
+                if element > 0:
+                    total += element
+
+    return total
+
+
 if __name__ == "__main__":
     main()
