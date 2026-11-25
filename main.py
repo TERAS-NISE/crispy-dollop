@@ -179,5 +179,52 @@ def functions_menu(matrix):
         else:
             print("Неверный пункт меню.")
 
+def main():
+    matrix = None
+    rows = 0
+    cols = 0
+
+    while True:
+        print("\n========== ГЛАВНОЕ МЕНЮ ==========")
+        print("1. Ввод размера массива")
+        print("2. Создание массива")
+        print("3. Просмотр массива")
+        print("4. Выполнение функций")
+        print("5. Выход")
+
+        choice = input("Выберите пункт меню: ")
+
+        if choice == "1":
+            rows, cols = input_size()
+            matrix = None
+            print("Размер массива сохранен.")
+
+        elif choice == "2":
+            if rows == 0 or cols == 0:
+                print("Сначала задайте размер массива.")
+                continue
+
+            new_matrix = create_matrix_menu(rows, cols)
+
+            if new_matrix is not None:
+                matrix = new_matrix
+                print("Массив успешно создан.")
+
+        elif choice == "3":
+            show_matrix(matrix)
+
+        elif choice == "4":
+            if matrix is None:
+                print("Сначала создайте массив.")
+            else:
+                matrix = functions_menu(matrix)
+
+        elif choice == "5":
+            print("Программа завершена.")
+            break
+
+        else:
+            print("Неверный пункт меню.")
+
 if __name__ == "__main__":
     main()
