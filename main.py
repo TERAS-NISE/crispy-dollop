@@ -112,5 +112,19 @@ def diagonal_sum(matrix):
 
     return total
 
+def max_element_position(matrix):
+    max_value = matrix[0][0]
+    max_row = 0
+    max_col = 0
+
+    for i in range(len(matrix)):
+        for j in range(len(matrix[i])):
+            if matrix[i][j] > max_value:
+                max_value = matrix[i][j]
+                max_row = i
+                max_col = j
+
+    return max_value, max_row, max_col
+
 if __name__ == "__main__":
     main()
