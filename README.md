@@ -22,7 +22,7 @@
 ## Запуск
 
 ```bash
-git clone https://github.com/ВАШ_ЛОГИН/matrix-practice.git
+git clone https://github.com/TERAS-NISE/crispy-dollop
 cd matrix-practice
 python main.py
 ```
@@ -45,4 +45,4 @@ python main.py
 
 ## Автор
 
-Ваше ФИО, группа, вариант N
+Горелов Арсений, КИ26-17/1Б, Вариант 6
