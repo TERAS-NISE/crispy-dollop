@@ -23,7 +23,7 @@
 
 ```bash
 git clone https://github.com/TERAS-NISE/crispy-dollop
-cd matrix-practice
+cd practica4
 python main.py
 ```
 
